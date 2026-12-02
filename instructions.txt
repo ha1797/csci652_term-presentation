@@ -1,0 +1,6 @@
+Instructions for preparing Presentation Slides
+Prepare 10-15 slides; 1 for intro, 1 for conclusions and 1 for references.
+Use remaining slides to give an overview of the topic, ongoing work; what you have
+learnt. Make constructive comments and/or list open problems/challenges.
+Figures, sketches, graphs, plots etc. convey the message better than words in oral
+presentations
